@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "revup-ios-chartboost",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUP-iOS-ChartBoost.git",
+      "state" : {
+        "revision" : "67ebd2513a9b14eb3228ac12e3276f8bd1b45461",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 2
+}
