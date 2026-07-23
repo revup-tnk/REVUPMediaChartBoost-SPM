@@ -12,7 +12,7 @@ let package = Package(
             targets: ["REVUPMediaChartBoostTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/revup-tnk/REVUP-iOS-ChartBoost.git", exact: "1.0.0"),
+        .package(url: "https://github.com/revup-tnk/REVUP-iOS-ChartBoost.git", exact: "1.1.0"),
     ],
     targets: [
         .target(
@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "REVUPMediaChartBoost",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.0.0/REVUPMediaChartBoost.zip",
-            checksum: "18637dac3ae9b4b5e0b712246daca3e50938cd23c0cf9e6f6933a7d91f4d2a99"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.1.0/REVUPMediaChartBoost.zip",
+            checksum: "acc434326da0ec6f4b43120ca4f85f58b25b3fb68a894aa5197889059fe5c28b"
         ),
     ]
 )
