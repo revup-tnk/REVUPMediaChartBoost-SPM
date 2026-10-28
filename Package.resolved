@@ -1,12 +1,12 @@
 {
   "pins" : [
     {
-      "identity" : "revup-ios-chartboost",
+      "identity" : "chartboost-monetization-ios-sdk",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/revup-tnk/REVUP-iOS-ChartBoost.git",
+      "location" : "https://github.com/ChartBoost/chartboost-monetization-ios-sdk.git",
       "state" : {
-        "revision" : "632e1f0b959e0ebeccdd77433cb73ac8692c906d",
-        "version" : "1.1.0"
+        "revision" : "d2a881de21d2ab31256709fb39732ae1713e0942",
+        "version" : "9.14.2"
       }
     }
   ],
